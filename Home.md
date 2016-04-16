@@ -13,3 +13,20 @@
 * `git rebase master -i`: [Rebase](https://git-scm.com/docs/git-rebase)
 * `git merge local_br`: Merge to master branch
 * `git push`: Push
+
+## Entity Design 
+{
+  "key": "string(Longitude)+string(Latitude)",
+  "properties": {
+    "Longitude": "float",
+    "Latitude": "float",
+    "StreetName": "string", **(optional)**
+    "DailyFreeParkingStartTime": "java.util.Date",
+    "DailyFreeParkingEndTime": "java.util.Date",
+    "HourlyFee": "float", **(optional)**
+    "FreeDays": "java.lang.String", **(optional)**
+    "IsOccupied": "boolean",
+    "OccupiedStartTime": "java.util.Date",
+    "OccupiedEndTime": "java.util.Date"
+  }
+}
