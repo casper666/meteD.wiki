@@ -14,7 +14,8 @@
 * `git merge local_br`: Merge to master branch
 * `git push`: Push
 
-## Entity Design 
+## Entity Design
+```
 {
   "key": "string(Longitude)+string(Latitude)",
   "properties": {
@@ -30,3 +31,4 @@
     "OccupiedEndTime": "java.util.Date"
   }
 }
+```
